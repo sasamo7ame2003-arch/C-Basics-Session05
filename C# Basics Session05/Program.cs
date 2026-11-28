@@ -13,13 +13,13 @@ namespace C__Basics_Session05
 
 
 
-            //Book password2 =new Book();
+            //Book password2 = new Book();
 
             //password2.password = "secret";
+            //Console.WriteLine(password2.copiesInStock);
 
             //An error will occur because private protects the data and prevents direct access from outside the class.
             #endregion
-
             #region Question2
             //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?
 
@@ -27,8 +27,12 @@ namespace C__Basics_Session05
             Book copiesInStock2 = new Book();
 
             copiesInStock2.copiesInStock = 5;
+
+            Console.WriteLine(copiesInStock2.copiesInStock);
             //Yes, the code compiles because internal allows access to members from anywhere within the same project
             #endregion
+          
+
         }
     }
 }
