@@ -12,12 +12,22 @@ namespace C__Basics_Session05
             // (outside the class). What happens, and why?
 
 
-            
-            Book password2 =new Book();
 
-            password2.password = "secret";
+            //Book password2 =new Book();
+
+            //password2.password = "secret";
 
             //An error will occur because private protects the data and prevents direct access from outside the class.
+            #endregion
+
+            #region Question2
+            //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?
+
+
+            Book copiesInStock2 = new Book();
+
+            copiesInStock2.copiesInStock = 5;
+            //Yes, the code compiles because internal allows access to members from anywhere within the same project
             #endregion
         }
     }
