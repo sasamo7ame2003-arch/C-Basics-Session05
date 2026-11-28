@@ -24,14 +24,22 @@ namespace C__Basics_Session05
             //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?
 
 
-            Book copiesInStock2 = new Book();
+            //Book copiesInStock2 = new Book();
 
-            copiesInStock2.copiesInStock = 5;
+            //copiesInStock2.copiesInStock = 5;
 
-            Console.WriteLine(copiesInStock2.copiesInStock);
+            //Console.WriteLine(copiesInStock2.copiesInStock);
             //Yes, the code compiles because internal allows access to members from anywhere within the same project
             #endregion
-          
+            #region Question3
+            //Add a public string Title; field to Book. Set it and print it from Main.
+
+            Book Title2 = new Book();
+            Title2.Title = "Python";
+            Console.WriteLine(Title2.Title);
+            //public allows access to data from outside the class so you can modify and print it normally
+            #endregion
+
 
         }
     }
