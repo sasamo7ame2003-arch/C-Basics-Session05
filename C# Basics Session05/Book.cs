@@ -12,6 +12,7 @@ namespace C__Basics_Session05
 
         // internal int copiesInStock = ;
 
-        public string Title;
+        // public string Title;
+        public Genre BookGenre { get; set; }
     }
 }

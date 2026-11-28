@@ -1,4 +1,5 @@
-﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+﻿using System.Drawing;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C__Basics_Session05
 {
@@ -20,6 +21,7 @@ namespace C__Basics_Session05
 
             //An error will occur because private protects the data and prevents direct access from outside the class.
             #endregion
+
             #region Question2
             //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? Why?
 
@@ -31,13 +33,26 @@ namespace C__Basics_Session05
             //Console.WriteLine(copiesInStock2.copiesInStock);
             //Yes, the code compiles because internal allows access to members from anywhere within the same project
             #endregion
+
             #region Question3
             //Add a public string Title; field to Book. Set it and print it from Main.
 
-            Book Title2 = new Book();
-            Title2.Title = "Python";
-            Console.WriteLine(Title2.Title);
+            //Book Title2 = new Book();
+            //Title2.Title = "Python";
+            //Console.WriteLine(Title2.Title);
             //public allows access to data from outside the class so you can modify and print it normally
+            #endregion
+
+            #region Question4
+            //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+            //assign it Genre.Science, and print it
+
+            Book Book2 = new Book();
+
+            Book2.BookGenre = Genre.Science;
+
+            Console.WriteLine(Book2.BookGenre);
+
             #endregion
 
 
