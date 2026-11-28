@@ -1,17 +1,24 @@
-﻿namespace C__Basics_Session05
+﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+
+namespace C__Basics_Session05
 {
     internal class Program
     {
         static void Main(string[] args)
 
         {
-            #region
+            #region Question1
             //Add a private string password = "secret"; field to a Book class. Try to print it from Main
-           // (outside the class). What happens, and why?
+            // (outside the class). What happens, and why?
 
-                        Book password2 =new Book();
+
+            
+            Book password2 =new Book();
 
             password2.password = "secret";
+
+            //An error will occur because private protects the data and prevents direct access from outside the class.
+            #endregion
         }
     }
 }
