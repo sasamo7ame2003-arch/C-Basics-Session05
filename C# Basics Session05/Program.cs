@@ -64,11 +64,19 @@ namespace C__Basics_Session05
             //Console.WriteLine((int)Genre.NonFiction);
             //Console.WriteLine((int)Genre.Science);
             #endregion
+
             #region Question6
             //Given int genreNumber = 1;, cast it into a Genre value and print the result.
-            int genreNumber = 1;
-            Genre genre = (Genre)genreNumber;
-            Console.WriteLine(genre);
+            //int genreNumber = 1;
+            //Genre genre = (Genre)genreNumber;
+            //Console.WriteLine(genre);
+            #endregion
+            #region Question7
+            //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
+
+            Genre genre = Genre.Fiction;
+            string result = genre.ToString();
+            Console.WriteLine(result);
             #endregion
 
 
