@@ -1,5 +1,6 @@
 ﻿using Microsoft.VisualBasic;
 using System.Drawing;
+using System.Transactions;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace C__Basics_Session05
@@ -72,13 +73,7 @@ namespace C__Basics_Session05
             //Genre genre = (Genre)genreNumber;
             //Console.WriteLine(genre);
             #endregion
-            #region Question7
-            //Given Genre genre = Genre.Fiction;, convert it into a string using ToString() and print it.
 
-            //Genre genre = Genre.Fiction;
-            //string result = genre.ToString();
-            //Console.WriteLine(result);
-            #endregion
             #region Question8
             //Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
             // print the result.
@@ -88,20 +83,74 @@ namespace C__Basics_Session05
 
             //Console.WriteLine(genre);
             #endregion
+
             #region Question9
             //Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
             // attempt the conversion.Print "Unknown genre" if it fails.
-            string genreText = "Mystery";
+            //string genreText = "Mystery";
 
-            bool result = Enum.TryParse(genreText, out Genre genre);
-            if (result)
+            //bool result = Enum.TryParse(genreText, out Genre genre);
+            //if (result)
+            //{
+            //    Console.WriteLine(genre);
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Unknown genre");
+            //}
+            #endregion
+
+            #region Question10 Task
+            Member m1 = new Member();
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine("========== Entere your data ============");
+            Console.ResetColor();
+
+            bool isparsed;
+            int id;
+            do
             {
-                Console.WriteLine(genre);
-            }
-            else
+                Console.WriteLine("Entere your id :");
+                isparsed = int.TryParse(Console.ReadLine(), out id);
+            } while (!isparsed);
+            m1.Id = id;
+
+            Console.WriteLine("Entere your name");
+            m1.Name = Console.ReadLine() ?? "no name found";
+
+            int age;
+            do
             {
-                Console.WriteLine("Unknown genre");
-            }
+                Console.WriteLine("Enter your age:");
+
+                isparsed = int.TryParse(Console.ReadLine(), out age);
+                        
+
+               
+            } while (!isparsed);
+
+            m1.Age = age;
+
+            Gender steGender;
+            do
+            {
+                isparsed = Enum.TryParse<Gender>(Console.ReadLine(), out steGender);
+            } while (!isparsed);
+            m1.Gender = steGender;
+
+            MembershipType steMembershipType;
+            do
+            {
+                isparsed = Enum.TryParse<MembershipType>(Console.ReadLine(), out steMembershipType);
+            } while (!isparsed);
+            m1.MembershipType = steMembershipType;
+            Console.Clear();
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine($"Hello{m1.Name},\n welcome to GOLD Gym");
+
+
+
+
             #endregion
 
         }

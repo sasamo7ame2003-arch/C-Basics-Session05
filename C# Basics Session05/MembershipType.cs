@@ -4,11 +4,9 @@ using System.Text;
 
 namespace C__Basics_Session05
 {
-    internal enum Genre
-
+    internal enum MembershipType
     {
-        Fiction,
-        NonFiction,
-        Science
+        Standard = 1,
+        Premium = 2
     }
 }
